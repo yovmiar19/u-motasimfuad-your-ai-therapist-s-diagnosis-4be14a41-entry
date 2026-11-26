@@ -1,4 +1,21 @@
+# Dependencies
 node_modules/
+
+# Build / bundle outputs
 *.tar.gz
+*.tgz
+dist/
+build/
+coverage/
+
+# Logs
 *.log
+npm-debug.log*
+
+# OS artifacts
 .DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
